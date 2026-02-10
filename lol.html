@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bundle Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Bundle Shop</h1>
+        <div id="cart">
+            <h2>Cart (<span id="cart-count">0</span>)</h2>
+            <ul id="cart-items"></ul>
+            <p>Total: Rp<span id="cart-total">0.00</span></p>
+            <button id="checkout">Checkout</button>
+        </div>
+    </header>
+    <main>
+        <section id="products">
+            <h2>Products</h2>
+            <div class="product" data-id="1" data-name="Meowl" data-price="10.00">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqWk92J34JRnJwVVE4-x3qNxoxv3BOCucwNg&s" alt="Meowl">
+                <h3>Meowl</h3>
+                <p>Rp10.00</p>
+                <label for="quantity-1">Quantity:</label>
+                <input type="number" id="quantity-1" class="quantity-input" value="1" min="1">
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="remove-from-cart">Remove</button>
+            </div>
+            <div class="product" data-id="2" data-name="Gajah Stroberi" data-price="20.00">
+                <img src="https://i.scdn.co/image/ab67616d00001e02435590edbeb56826b948ba57" alt="Gajah Stroberi">
+                <h3>Gajah Stroberi</h3>
+                <p>Rp20.00</p>
+                <label for="quantity-2">Quantity:</label>
+                <input type="number" id="quantity-2" class="quantity-input" value="1" min="1">
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="remove-from-cart">Remove</button>
+            </div>
+            <div class="product" data-id="3" data-name="Tung Tung Tung Sahur" data-price="15.00">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy1rZ2987WPeeOexcR7CUv4pCDCHpjOlJi5A&s" alt="Tung Tung Tung Sahur">
+                <h3>Tung Tung Tung Sahur</h3>
+                <p>Rp15.00</p>
+                <label for="quantity-3">Quantity:</label>
+                <input type="number" id="quantity-3" class="quantity-input" value="1" min="1">
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="remove-from-cart">Remove</button>
+            </div>
+            <div class="product" data-id="4" data-name="Six Seven" data-price="25.00">
+                <img src="https://static.wikia.nocookie.net/stealabr/images/8/83/BOIIIIIII_SIX_SEVEN_%F0%9F%98%82%F0%9F%98%82%F0%9F%98%82%F0%9F%98%82%F0%9F%98%82%F0%9F%98%82%F0%9F%98%82%F0%9F%98%82%F0%9F%98%82%F0%9F%98%82.png/revision/latest/thumbnail/width/360/height/360?cb=20251230143416" alt="Six Seven">
+                <h3>Six Seven</h3>
+                <p>Rp25.00</p>
+                <label for="quantity-4">Quantity:</label>
+                <input type="number" id="quantity-4" class="quantity-input" value="1" min="1">
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="remove-from-cart">Remove</button>
+            </div>
+            <div class="product" data-id="5" data-name="Sammy" data-price="30.00">
+                <img src="https://tr.rbxcdn.com/180DAY-4a564dc60a713ae5c79c679bee440ba8/420/420/BackAccessory/Webp/noFilter" alt="Sammy">
+                <h3>Sammy</h3>
+                <p>Rp30.00</p>
+                <label for="quantity-5">Quantity:</label>
+                <input type="number" id="quantity-5" class="quantity-input" value="1" min="1">
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="remove-from-cart">Remove</button>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

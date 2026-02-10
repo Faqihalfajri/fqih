@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #b0e7ec;
+}
+
+header {
+    background-color: #597e92;
+    color: rgb(43, 44, 62);
+    padding: 1rem;
+    text-align: center;
+}
+
+#cart {
+    margin-top: 1rem;
+    background-color: #a3e8f4;
+    padding: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#cart-items {
+    list-style: none;
+    padding: 0;
+}
+
+main {
+    padding: 2rem;
+}
+
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.product {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 200px;
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    max-width: 150px;
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+.product label {
+    display: block;
+    margin: 0.5rem 0 0.2rem;
+    font-weight: bold;
+}
+
+.product input.quantity-input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.product button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 0.5rem;
+    cursor: pointer;
+    border-radius: 3px;
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+.product button:hover {
+    background-color: #218838;
+}
+
+.product button.remove-from-cart {
+    background-color: #dc3545; /* Warna merah untuk tombol Remove */
+}
+
+.product button.remove-from-cart:hover {
+    background-color: #c82333;
+}
+
+#checkout {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+#checkout:hover {
+    background-color: #0056b3;
+}
